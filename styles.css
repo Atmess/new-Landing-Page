@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: " Roboto";
+  margin: 0; 
+  background: #f4f7fb;
+  color: #253238;
+}
+.headerclass {
+  background: #1F2937;
+}
+.header-logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 150px;
+  padding: 10px 0;
+}
+.header-logo-text {
+  color: #E5e7eb;
+  font-size: 24px;
+  font-weight: bold;
+}
+.header-links {
+  display: flex;
+  gap: 10px;
+}
+.header-links a {
+  color: #E5e7eb;
+  font-size: 18px;
+  margin-right: 10px;
+}
+.hero {
+  background: #1F2937;
+  color: #E5e7eb;
+  padding: 50px 150px;
+}
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero-text h2 {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+}
+.hero-text p {
+  font-size: 18px;
+  color: #f9faf8;
+  margin-top: 0;
+}
+.hero-button {
+  background: #3882fb;
+  border: none;
+  padding: 10px 36px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 10px;
+  color: #f9faf8;
+}
+.hero-buttons {
+  display: flex;
+  gap: 10px;
+  margin-right: 10px;
+}
+.member {
+  background: white;
+}
+.member-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0px 250px;
+padding: 10px 0;
+}
+.member-information {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+}
+.member-information p {
+  font-size: 18px;
+  margin-top: 0;
+}
+.testimonial {
+  background: #e5e7eb;
+}
+.testimonial-content {
+  margin: 0px 250px;
+  padding: 10px 0;
+  color: #1F2937;
+  font-size: 36px;
+  font-weight: 300;
+}
+.contact {
+  background: white;
+}
+.contact-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #3882fb;
+  margin: 100px 300px;
+  padding: 50px;
+}
+.contact-button {
+  background: #3882fb;
+  padding: 10px 36px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 10px;
+  color: #f9faf8;
+  border: 2px solid white;
+}
+.contact-info{
+  color: #f9faf8;
+  font-size: 18px;
+  display: inline-block;
+  margin-left: 20px;
+}
+.contact-info p {
+  margin: 0;
+  padding: 0;
+}
+.contact-info h2 {
+  margin: 0;
+  padding: 0 ;
+}
+footer {
+  padding: 10px;
+  text-align: center;
+  background: #1F2937;
+  color: #E5e7eb;
+}
